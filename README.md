@@ -1,6 +1,6 @@
 # Ex-3-RECOGNITION-OF-A-VALID-ARITHMETIC-EXPRESSION-THAT-USES-OPERATOR-AND-USING-YACC
 # Register Number : 212224230295
-# Date:27-11-2026
+# Date:05-12-2026
 # AIM
 To write a yacc program to recognize a valid arithmetic expression that uses operator +,- ,* and /.
 # ALGORITHM
@@ -101,9 +101,8 @@ void yyerror(const char *s)
 ```
 
 # OUTPUT
-<img width="1031" height="528" alt="image" src="https://github.com/user-attachments/assets/9b28c25c-7e4f-4ac5-b08d-55adebd3386c" />
+<img width="1207" height="637" alt="image" src="https://github.com/user-attachments/assets/f8d2863d-b052-4da3-b403-8b83637dda9b" />
 
-<img width="1045" height="387" alt="image" src="https://github.com/user-attachments/assets/cb6f5d13-2cd1-489b-8c74-4e91cf034dc5" />
 
 # RESULT
 A YACC program to recognize a valid arithmetic expression that uses operator +,-,* and / is executed successfully and the output is verified.
